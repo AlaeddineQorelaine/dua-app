@@ -58,7 +58,7 @@ Free, no ads, no account, no data collected.
 
 Android shows this warning for any app that doesn't come from the Google Play Store. It's normal.
 
-If you installed the very first version (1.0.0), uninstall it before installing this one.
+If you installed a copy of DUA before December 8, 2026, uninstall it before installing this one.
 
 ## Privacy
 
