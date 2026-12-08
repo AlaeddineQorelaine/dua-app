@@ -1,5 +1,7 @@
 # DUA 🌙
 
+<p align="center"><img src="poster.jpg" alt="DUA app poster" width="420"></p>
+
 A calm, simple app for daily adhkar and duas.
 
 Free, no ads, no account, no data collected.
