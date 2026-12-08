@@ -48,6 +48,61 @@ Free, no ads, no account, no data collected.
 
 ## Download
 
-Download **DUA.apk** from the [latest release](https://github.com/AlaeddineQorelaine/dua-app/releases/latest) and open it on your Android phone.
+**[Download DUA.apk](https://github.com/AlaeddineQorelaine/dua-app/releases/latest/download/DUA.apk)** (Android 7.0 or newer, about 300 KB)
 
-Android may show a warning when you install it, because the app doesn't come from the Google Play Store. That's normal.
+## How to install
+
+1. Tap the download link above on your Android phone.
+2. Open the downloaded **DUA.apk**.
+3. If Android asks, allow **Install unknown apps** for your browser or file manager, then tap **Install**.
+
+Android shows this warning for any app that doesn't come from the Google Play Store. It's normal.
+
+If you installed the very first version (1.0.0), uninstall it before installing this one.
+
+## Privacy
+
+- No account, no sign-in, no ads.
+- No tracking and no analytics. The app collects no personal information.
+- Your counts, Sakīna time and settings stay on your phone only.
+- The only permission the app asks for is internet access. It uses it to download the duas, the recitation audio and the fonts.
+
+## Credits
+
+- Duas and translations from the [OpenDua](https://opendua.org) dataset by Ihsan Labs at the Human Development Fund, licensed CC BY 4.0.
+- Based on *Hisn al-Muslim* by Sa'id ibn Ali ibn Wahf al-Qahtani. Each dua links to its source on [Sunnah.com](https://sunnah.com/hisn).
+- Recitation by Muhammad Jumah for OpenDua, licensed CC BY 4.0.
+
+## Feedback
+
+Found a mistake in a dua, a translation or the app? Have an idea? Please open an [issue](https://github.com/AlaeddineQorelaine/dua-app/issues). Every correction is welcome.
+
+---
+
+<div dir="rtl" align="right">
+
+## بالعربية
+
+**DUA** تطبيق هادئ وبسيط للأذكار والأدعية اليومية. تفتحه فتجد مباشرة الذكر المناسب لوقتك: أذكار الصباح، أذكار اليوم، أذكار المساء، أو أذكار قبل النوم.
+
+**ماذا ستجد فيه:**
+
+- ذكر مناسب لوقتك تلقائيا، مع التاريخ الهجري
+- عداد بسيط للأذكار التي تكرر
+- الاستماع إلى التلاوة
+- مشاركة الدعاء على شكل صورة
+- «سكينة»: وقتك مع الذكر كل يوم، مع هدف يومي
+- سماء هادئة تتغير مع ساعات اليوم، وشكل القمر الحقيقي في كل ليلة
+- واجهة بالعربية أو بالإنجليزية
+
+**[تحميل التطبيق](https://github.com/AlaeddineQorelaine/dua-app/releases/latest/download/DUA.apk)** (أندرويد 7 أو أحدث)
+
+**طريقة التثبيت:** حمل الملف وافتحه، وإذا طلب منك الهاتف السماح بتثبيت التطبيقات من مصادر غير معروفة فاسمح بذلك ثم اضغط «تثبيت». هذا التنبيه عادي لأن التطبيق ليس من متجر Google Play.
+
+**الخصوصية:** التطبيق مجاني، بلا إعلانات، ولا يحتاج إلى حساب، ولا يجمع أي معلومات عنك. كل ما يخصك يبقى على هاتفك فقط. يستعمل الإنترنت فقط لتحميل الأدعية والتلاوة والخطوط.
+
+**المصادر:** الأدعية من حصن المسلم لسعيد بن علي بن وهف القحطاني، عبر مجموعة بيانات OpenDua، والتلاوة بصوت محمد جمعة.
+
+**ملاحظاتكم:** إذا وجدت خطأ في دعاء أو ترجمة، أو كانت لديك فكرة، فاكتب لنا في قسم [Issues](https://github.com/AlaeddineQorelaine/dua-app/issues). وجزاكم الله خيرا.
+
+</div>
